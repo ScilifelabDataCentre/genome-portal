@@ -61,7 +61,7 @@ RUN mkdir -p /tmp/browser/plugins /tmp/gwas-plugin-stage && \
 
 
 ## Stage 3: Serve the generated html using nginx
-FROM nginxinc/nginx-unprivileged:stable-alpine@sha256:45ce1e2e699234253d1def7baa96218a5d00b498d1ba0cbb1a17b6bdf73d1351
+FROM nginx/nginx-unprivileged:stable-alpine@sha256:637c35e46af7bc0dd3d3bcf7162e004e13ab3b370fde7cd416e2ac410b5a985a
 
 COPY docker/nginx-custom.conf /etc/nginx/conf.d/default.conf 
 
