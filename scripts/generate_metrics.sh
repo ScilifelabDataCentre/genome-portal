@@ -79,7 +79,7 @@ chmod 644 "$OUTPUT_FILE" # Ensure the output file is readable by all users (the 
 
 DOI_OUTPUT_FILE="${ROOT_DIR}/static/api/dois.csv"
 DOI_EXCLUDE_TRACK_PATTERNS=("currently not displayed")
-DOI_EXCLUDE_REGEX="$(IFS="|"; echo "${DOI_EXCLUDE_TRACK_PATTERNS[*]}")" 
+DOI_EXCLUDE_REGEX="$(IFS="|"; echo "${DOI_EXCLUDE_TRACK_PATTERNS[*]}")"
 
 json_files=()
 species_pages=()
