@@ -70,6 +70,17 @@ Note that BED documentation sometimes discusses BED followed with a number, such
 
 JBrowse 2 also supports the bigBED format, which is a binary, indexed format that is recommended for large BED-formatted datasets in order to improve performance. Please see the <a href="https://genome.ucsc.edu/goldenPath/help/bigBed.html" target="_blank">bigBED documentation</a> for how to convert BED to bigBED.
 
+#### BigWig
+
+<a href="https://genome.ucsc.edu/goldenPath/help/bigWig.html" target="_blank">BigWig</a> is a binary, indexed format for quantitative data that varies continuously along the genome, such as sequencing coverage, GC content, or recombination rates. Since JBrowse 2 only reads the part of the file that is currently on screen, BigWig is well suited for large datasets and a [potential alternative to BAM files](#bam), which we do not host on the portal. BigWig files can be created from bedGraph or wiggle (WIG) files with the UCSC tools `bedGraphToBigWig` and `wigToBigWig`.
+
+```
+# Usage example based on the UCSC documentation
+# https://genome.ucsc.edu/goldenPath/help/bigWig.html
+
+wigToBigWig input.wig chrom.sizes myBigWig.bw
+```
+
 #### EMBL
 
 JBrowse 2 does not support the European Molecular Biology Laboratory (EMBL) annotation format, but it can be converted to GFF with the AGAT toolkit that was discussed in the GFF/GTF section above. Note that a different AGAT script is needed for converting EMBL files: `agat_convert_sp_gxf2gxf.pl`.
